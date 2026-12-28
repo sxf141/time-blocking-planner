@@ -66,7 +66,7 @@ export function Planner({w}:{w:UiStrings}){
  update({day:next,previous:current,current:{...current,day:next,blocks:current.blocks.map(v=>v===b?{...v,done:!v.done}:v)}})
  }
  async function send(kind:Format){if(!current||busy)return;wait(kind);say('');done(false)
- try{const text=await deliver(kind,current.blocks,current.missed,stamp,w);say(text);if(!backup&&text){done(true);track('export',{tool:'planner',format:kind})}}
+ try{const text=await deliver(kind,current.blocks,current.missed,stamp,w);say(text);if(!backup&&text)done(true);track('export',{tool:'planner',format:kind})}
  catch{say(w.failed)}finally{wait('')}}
  function field(id:string,label:string,value:string,on:(s:string)=>void,type='text',placeholder='',disabled=false){
  const bad=error===id&&problem?.[0]===id

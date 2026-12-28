@@ -769,6 +769,7 @@
     }
   ],
   "footerNote": "本站由站主独立运营。",
+  "attribution": false,
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [
@@ -777,7 +778,6 @@
     ],
     "reviewPricing": true
   },
-  "attribution": false,
   "analyticsTags": {
     "ga4": "G-MD87SGZ1LE"
   }

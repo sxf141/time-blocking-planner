@@ -25,6 +25,7 @@ export async function site(request,env){
  const {name,props={}}=data
  if(typeof name!=='string'||!/^[a-z][a-z_0-9]{0,60}$/.test(name)||['purchase','refund','paid_task','checkout_started','checkout_completed','checkout_expired','payment_failed'].includes(name))return invalid()
  const clean={}
+ if(name==="page_view"&&props?.entrance===true)clean.entrance=true
  for(const [k,v] of Object.entries(props||{}))if(/^(site_version_id|retry|probe|utm_source|utm_medium|utm_campaign|utm_content|tool|operation|capability|reason|error|format|duration|duration_ms|where|step|source|variant|product|moment|offer|experiment|plan|action|tool_id|tier)$/.test(k)&&['string','boolean','number'].includes(typeof v)) clean[k]=typeof v==='string'?v.slice(0,100):v
  if(request.headers.get('x-shipsite-probe')==='1'||request.headers.has('x-shipsite-qa-visit'))clean.probe=1
  await env.DB.prepare('INSERT INTO shipsite_events(id,name,path,props,occurred_at,sid) VALUES(?,?,?,?,?,?)').bind(id('evt_'),name,path,JSON.stringify(clean),now,'').run()
