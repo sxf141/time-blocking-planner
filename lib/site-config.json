@@ -9,8 +9,8 @@
     {
       "path": "/",
       "contentKey": "home",
-      "title": "免费时间分块计划表｜查下time Blocking Planner这个词能不能做",
-      "description": "免费时间分块计划表：录入会议和待办，排好今天。会议改动后，先比较原时段和新时段，确认后再导出。",
+      "title": "免费时间分块计划表｜临时加会后重新安排任务",
+      "description": "输入固定会议和待办时长，生成今天的时间表。临时加会后，对比调整前后的时段，找出排不下的任务，确认后再导出。",
       "index": true,
       "canonical": "/",
       "navLabel": "计划表",
@@ -777,6 +777,7 @@
     ],
     "reviewPricing": true
   },
+  "attribution": false,
   "analyticsTags": {
     "ga4": "G-MD87SGZ1LE"
   }
