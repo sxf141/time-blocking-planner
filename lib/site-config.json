@@ -6,500 +6,280 @@
   "language": "zh",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "免费时间分块计划表｜查下time Blocking Planner这个词能不能做",
-    "description": "免费时间分块计划表：录入会议和待办，排好今天。会议改动后，先比较原时段和新时段，确认后再导出。",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "计划表",
-    "role": "home",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "bf831066c5aa616c65fb5bed28c2ec9d89f9b89a35bfb690804b2bd567be79d3",
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:21cc32bbb5ca449a549df25cd21a4e838ca26920171f140501ab60373e5c2c43",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-28"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "隐私说明｜查下time Blocking Planner这个词能不能做",
-    "description": "了解当天计划在本机的保存方式，以及通过联系表单发送的信息如何使用。",
-    "index": false,
-    "canonical": "/privacy/",
-    "navLabel": "隐私说明",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/privacy/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "09a63e10f773954f08ec56300631c30be4503e81f386e336fc0f2a8e4b4218ed",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:e5c16ad2452edc931e54626c02a4f93a1a2bf3d459ca2ef9774025bce8c08e20",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-28"
-  },
-  {
-    "path": "/pricing/",
-    "contentKey": "pricing",
-    "title": "时间分块计划表价格｜查下time Blocking Planner这个词能不能做",
-    "description": "查看时间分块计划表价格。比较免费排程、常用和备份方案，选适合自己的付费周期。",
-    "index": true,
-    "canonical": "/pricing/",
-    "navLabel": "价格与方案",
-    "role": "pricing",
-    "routeArchetype": "pricing",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/pricing/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "3fb4e0878ea864a8f42f1dacaa8609b7fb430af30e429fa6623165e0f083a507",
-    "requiredStates": [
-      "plans_ready",
-      "checkout_unavailable_or_removed"
-    ],
-    "requiredActions": [
-      "inspect_plan_limits",
-      "select_plan_or_contact"
-    ],
-    "copyContractRef": "copy:a1f942a8284a0fb64302c51f4ec2e5e24bdc19246cf69d872c65b08b31beb0ac",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-28"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "订阅与退款说明｜查下time Blocking Planner这个词能不能做",
-    "description": "查看订阅的计费周期、取消续订与退款申请说明。",
-    "index": false,
-    "canonical": "/terms/",
-    "navLabel": "订阅与退款",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/terms/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "3bf19bd2ccdb3490616ed5f05636c801074d50ad01d42e6804c34ad96e078fec",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:356a30f79637d155cf7a35b4e1df356b3db6995f449fd4a34bf9757a538d0871",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-28"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "联系站主｜查下time Blocking Planner这个词能不能做",
-    "description": "通过表单反馈排程结果、建议、扣款疑问或隐私请求。",
-    "index": false,
-    "canonical": "/contact/",
-    "navLabel": "联系站主｜查下time Blocking Planner这个词能不能做",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "cf08ec02d67208bb73d9c5d095f488a5fe57d946f9f4a5df662214e10d371a55",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:83f9fe46c1f1862c3fa6dd2dee65260454834a457433ebb2b63036dc8a6751db",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-28"
-  },
-  {
-    "path": "/cookies/",
-    "contentKey": "cookies",
-    "title": "查下time Blocking Planner这个词能不能做｜浏览器存储说明",
-    "description": "了解清除本站的浏览器数据前该保留什么，以及如何只清理本站的数据。",
-    "index": false,
-    "canonical": "/cookies/",
-    "navLabel": "查下time Blocking Planner这个词能不能做｜浏览器存储说明",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/cookies/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "407b2420b75aea6796f7e1c5a7b979045be99bb7106421b43800684734b07a52",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:d1702d9a472182eab8004498bd41dd9132d69f20745d176505e18e0566d38db7",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-28"
-  },
-  {
-    "path": "/refund/",
-    "contentKey": "refund",
-    "title": "查下time Blocking Planner这个词能不能做｜退款说明",
-    "description": "了解取消续订与退款的区别，以及申请退款时应提供哪些订单信息。",
-    "index": false,
-    "canonical": "/refund/",
-    "navLabel": "查下time Blocking Planner这个词能不能做｜退款说明",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/refund/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "4aba4ae144d173f28bfa00887330e94424e79fae3d32755380da14a51c01c820",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:8f81185cf689b345ca03e42923b128cdf3dddfd4cc289c5e820faef80aeed0ef",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-28"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "免费时间分块计划表｜查下time Blocking Planner这个词能不能做",
+      "description": "免费时间分块计划表：录入会议和待办，排好今天。会议改动后，先比较原时段和新时段，确认后再导出。",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "计划表",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "bf831066c5aa616c65fb5bed28c2ec9d89f9b89a35bfb690804b2bd567be79d3",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:21cc32bbb5ca449a549df25cd21a4e838ca26920171f140501ab60373e5c2c43",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-28"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "隐私说明｜查下time Blocking Planner这个词能不能做",
+      "description": "了解当天计划在本机的保存方式，以及通过联系表单发送的信息如何使用。",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "隐私说明",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "09a63e10f773954f08ec56300631c30be4503e81f386e336fc0f2a8e4b4218ed",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:e5c16ad2452edc931e54626c02a4f93a1a2bf3d459ca2ef9774025bce8c08e20",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-28"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "时间分块计划表价格｜查下time Blocking Planner这个词能不能做",
+      "description": "查看时间分块计划表价格。比较免费排程、常用和备份方案，选适合自己的付费周期。",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "价格与方案",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "3fb4e0878ea864a8f42f1dacaa8609b7fb430af30e429fa6623165e0f083a507",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:a1f942a8284a0fb64302c51f4ec2e5e24bdc19246cf69d872c65b08b31beb0ac",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-28"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "订阅与退款说明｜查下time Blocking Planner这个词能不能做",
+      "description": "查看订阅的计费周期、取消续订与退款申请说明。",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "订阅与退款",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "3bf19bd2ccdb3490616ed5f05636c801074d50ad01d42e6804c34ad96e078fec",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:356a30f79637d155cf7a35b4e1df356b3db6995f449fd4a34bf9757a538d0871",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-28"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "联系站主｜查下time Blocking Planner这个词能不能做",
+      "description": "通过表单反馈排程结果、建议、扣款疑问或隐私请求。",
+      "index": false,
+      "canonical": "/contact/",
+      "navLabel": "联系站主｜查下time Blocking Planner这个词能不能做",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "cf08ec02d67208bb73d9c5d095f488a5fe57d946f9f4a5df662214e10d371a55",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:83f9fe46c1f1862c3fa6dd2dee65260454834a457433ebb2b63036dc8a6751db",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-28"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "查下time Blocking Planner这个词能不能做｜浏览器存储说明",
+      "description": "了解清除本站的浏览器数据前该保留什么，以及如何只清理本站的数据。",
+      "index": false,
+      "canonical": "/cookies/",
+      "navLabel": "查下time Blocking Planner这个词能不能做｜浏览器存储说明",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "407b2420b75aea6796f7e1c5a7b979045be99bb7106421b43800684734b07a52",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:d1702d9a472182eab8004498bd41dd9132d69f20745d176505e18e0566d38db7",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-28"
+    },
+    {
+      "path": "/refund/",
+      "contentKey": "refund",
+      "title": "查下time Blocking Planner这个词能不能做｜退款说明",
+      "description": "了解取消续订与退款的区别，以及申请退款时应提供哪些订单信息。",
+      "index": false,
+      "canonical": "/refund/",
+      "navLabel": "查下time Blocking Planner这个词能不能做｜退款说明",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/refund/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "4aba4ae144d173f28bfa00887330e94424e79fae3d32755380da14a51c01c820",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:8f81185cf689b345ca03e42923b128cdf3dddfd4cc289c5e820faef80aeed0ef",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-28"
+    }
+  ],
   "nav": [
-  {
-    "label": "计划表",
-    "href": "/"
-  },
-  {
-    "label": "价格与方案",
-    "href": "/pricing/"
-  }
-],
+    {
+      "label": "计划表",
+      "href": "/"
+    },
+    {
+      "label": "价格与方案",
+      "href": "/pricing/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#edfa82",
-  "surface": "#ffffff",
-  "text": "#20251c",
-  "accent": "#ac104d",
-  "font": "system-ui, sans-serif"
-},
-  "visual": {
-  "buttonGeometry": "主按钮（primary button）玫红白字，次按钮（secondary button）白底深边，未就绪按钮（disa",
-  "dataDisplay": "首个固定项三字段依次用 #fixed-name、#fixed-start、#fixed-end；后续追加稳定编号。预览与",
-  "sectionSequence": [],
-  "density": "comfortable",
-  "motion": "subtle",
-  "motionMotifs": [
-    "工作时结果位置显示阶段和已排数量，role=progressbar 的 aria-valuenow 随已处理数更新，ar",
-    "确认或预览时 data-state=result 或 preview 下的时间行180毫秒淡入上移，减少动态偏好下直接显"
-  ],
-  "typeScale": 1.32,
-  "headingWeight": 700,
-  "headingCase": "none",
-  "contentMeasure": 72,
-  "maxWidth": 1200,
-  "colors": {
     "background": "#edfa82",
     "surface": "#ffffff",
     "text": "#20251c",
     "accent": "#ac104d",
-    "secondary": "#626753",
-    "gradient": {
-      "angle": 165,
-      "from": "#e5de7c",
-      "to": "#dab472"
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "buttonGeometry": "主按钮（primary button）玫红白字，次按钮（secondary button）白底深边，未就绪按钮（disa",
+    "dataDisplay": "首个固定项三字段依次用 #fixed-name、#fixed-start、#fixed-end；后续追加稳定编号。预览与",
+    "sectionSequence": [],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "工作时结果位置显示阶段和已排数量，role=progressbar 的 aria-valuenow 随已处理数更新，ar",
+      "确认或预览时 data-state=result 或 preview 下的时间行180毫秒淡入上移，减少动态偏好下直接显"
+    ],
+    "typeScale": 1.32,
+    "headingWeight": 700,
+    "headingCase": "none",
+    "contentMeasure": 72,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#edfa82",
+      "surface": "#ffffff",
+      "text": "#20251c",
+      "accent": "#ac104d",
+      "secondary": "#626753",
+      "gradient": {
+        "angle": 165,
+        "from": "#e5de7c",
+        "to": "#dab472"
+      },
+      "font": "'Noto Sans SC', sans-serif",
+      "headingFont": "'Noto Sans SC', sans-serif"
     },
-    "font": "'Noto Sans SC', sans-serif",
-    "headingFont": "'Noto Sans SC', sans-serif"
-  },
-  "variantDefaults": {
-    "controls": "上传区域（upload area）深虚线带选择文件键，输入框（input）和下拉选择（select）墨边白底，滑块（sl"
-  },
-  "aestheticDirection": "改会荧光笔",
-  "customDialect": {
-    "space": {
-      "related": 0.9,
-      "group": 1,
-      "section": 1
+    "variantDefaults": {
+      "controls": "上传区域（upload area）深虚线带选择文件键，输入框（input）和下拉选择（select）墨边白底，滑块（sl"
     },
-    "textureOpacity": 0
+    "aestheticDirection": "改会荧光笔",
+    "customDialect": {
+      "space": {
+        "related": 0.9,
+        "group": 1,
+        "section": 1
+      },
+      "textureOpacity": 0
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "改会后，哪件事放不下？",
+      "lede": "先看哪些任务要挪，再决定是否采用新时间。"
+    },
+    "signatureObject": "",
+    "subjectInventory": []
   },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "改会后，哪件事放不下？",
-    "lede": "先看哪些任务要挪，再决定是否采用新时间。"
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
   "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav"
-      },
-      {
-        "type": "hero"
-      },
-      {
-        "type": "tool",
-        "variant": "改会后原时段留墨，新时段划亮",
-        "capability": "planner"
-      },
-      {
-        "type": "steps",
-        "source": "how-it-works"
-      },
-      {
-        "type": "group",
-        "children": [
-          {
-            "type": "steps",
-            "source": "worked-example"
-          },
-          {
-            "type": "media",
-            "source": "worked-example"
-          }
-        ]
-      },
-      {
-        "type": "prose",
-        "source": "limits"
-      },
-      {
-        "type": "prose",
-        "source": "review"
-      },
-      {
-        "type": "prose",
-        "source": "site"
-      },
-      {
-        "type": "actions",
-        "source": "closing"
-      },
-      {
-        "type": "footer"
-      }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/pricing/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "cards",
-          "source": "plans"
-        },
-        {
-          "type": "table",
-          "source": "comparison",
-          "mobilePresentation": "cards"
-        },
-        {
-          "type": "faq",
-          "source": "faq"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/contact/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "actions",
-          "variant": "站主留言表单 data-shipsite-contact 和发送状态"
-        },
-        {
-          "type": "prose",
-          "source": "tool-feedback"
-        },
-        {
-          "type": "prose",
-          "source": "account-requests"
-        },
-        {
-          "type": "prose",
-          "source": "scope"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/privacy/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "prose",
-          "source": "local-data"
-        },
-        {
-          "type": "prose",
-          "source": "messages"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/terms/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "prose",
-          "source": "subscription"
-        },
-        {
-          "type": "prose",
-          "source": "refunds"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/cookies/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "steps",
-          "source": "before-clearing"
-        },
-        {
-          "type": "prose",
-          "source": "manage-storage"
-        },
-        {
-          "type": "prose",
-          "source": "privacy"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/refund/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero"
-        },
-        {
-          "type": "prose",
-          "source": "eligibility"
-        },
-        {
-          "type": "steps",
-          "source": "request"
-        },
-        {
-          "type": "prose",
-          "source": "operator"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/": {
     "root": {
       "type": "shell",
       "children": [
@@ -552,205 +332,449 @@
         }
       ]
     }
-  }
-},
+  },
+  "routeCompositions": {
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "cards",
+            "source": "plans"
+          },
+          {
+            "type": "table",
+            "source": "comparison",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "faq",
+            "source": "faq"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "actions",
+            "variant": "站主留言表单 data-shipsite-contact 和发送状态"
+          },
+          {
+            "type": "prose",
+            "source": "tool-feedback"
+          },
+          {
+            "type": "prose",
+            "source": "account-requests"
+          },
+          {
+            "type": "prose",
+            "source": "scope"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "local-data"
+          },
+          {
+            "type": "prose",
+            "source": "messages"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "subscription"
+          },
+          {
+            "type": "prose",
+            "source": "refunds"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "steps",
+            "source": "before-clearing"
+          },
+          {
+            "type": "prose",
+            "source": "manage-storage"
+          },
+          {
+            "type": "prose",
+            "source": "privacy"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/refund/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "prose",
+            "source": "eligibility"
+          },
+          {
+            "type": "steps",
+            "source": "request"
+          },
+          {
+            "type": "prose",
+            "source": "operator"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero"
+          },
+          {
+            "type": "tool",
+            "variant": "改会后原时段留墨，新时段划亮",
+            "capability": "planner"
+          },
+          {
+            "type": "steps",
+            "source": "how-it-works"
+          },
+          {
+            "type": "group",
+            "children": [
+              {
+                "type": "steps",
+                "source": "worked-example"
+              },
+              {
+                "type": "media",
+                "source": "worked-example"
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "source": "limits"
+          },
+          {
+            "type": "prose",
+            "source": "review"
+          },
+          {
+            "type": "prose",
+            "source": "site"
+          },
+          {
+            "type": "actions",
+            "source": "closing"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
   "capabilities": [],
   "toolSpecs": [
-  {
-    "id": "planner",
-    "title": "时间分块计划表",
-    "jtbd": "根据访客输入的当天范围、固定时段、可移动任务及其时长生成不重叠的时间轴，插入临时事项后保持固定项并预览保留、移动和未排项及原因，允许确认、放弃和撤销并导出已确认计划。",
-    "inputs": [
-      {
-        "id": "start",
-        "kind": "text",
-        "label": "今天开始",
-        "required": true
+    {
+      "id": "planner",
+      "title": "时间分块计划表",
+      "jtbd": "根据访客输入的当天范围、固定时段、可移动任务及其时长生成不重叠的时间轴，插入临时事项后保持固定项并预览保留、移动和未排项及原因，允许确认、放弃和撤销并导出已确认计划。",
+      "inputs": [
+        {
+          "id": "start",
+          "kind": "text",
+          "label": "今天开始",
+          "required": true
+        },
+        {
+          "id": "end",
+          "kind": "text",
+          "label": "结束",
+          "required": true
+        },
+        {
+          "id": "task",
+          "kind": "text",
+          "label": "可移动任务",
+          "required": true
+        },
+        {
+          "id": "minutes",
+          "kind": "number",
+          "label": "时长（分钟）",
+          "required": true
+        }
+      ],
+      "output": {
+        "label": "已确认计划",
+        "description": "按时序列出起止、分类、分钟与未排原因，预览标新旧时段。"
       },
-      {
-        "id": "end",
-        "kind": "text",
-        "label": "结束",
-        "required": true
-      },
-      {
-        "id": "task",
-        "kind": "text",
-        "label": "可移动任务",
-        "required": true
-      },
-      {
-        "id": "minutes",
-        "kind": "number",
-        "label": "时长（分钟）",
-        "required": true
-      }
+      "acceptance": [
+        {
+          "id": "morning",
+          "given": {
+            "start": "09:00",
+            "end": "12:00",
+            "task": "写方案",
+            "minutes": "60"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "写方案"
+            },
+            {
+              "kind": "contains",
+              "value": "10:00"
+            }
+          ]
+        },
+        {
+          "id": "change",
+          "given": {
+            "start": "09:00",
+            "end": "12:00",
+            "task": "复核",
+            "minutes": "60"
+          },
+          "expect": [],
+          "actions": [
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "click",
+              "target": "添加固定时段"
+            },
+            {
+              "do": "type",
+              "target": "#fixed-name",
+              "text": "临时会议"
+            },
+            {
+              "do": "type",
+              "target": "#fixed-start",
+              "text": "09:00"
+            },
+            {
+              "do": "type",
+              "target": "#fixed-end",
+              "text": "09:30"
+            },
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "10:30"
+            },
+            {
+              "do": "click",
+              "target": "确认调整"
+            },
+            {
+              "do": "click",
+              "target": "撤销上次确认"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "10:00"
+            }
+          ]
+        },
+        {
+          "id": "short",
+          "given": {
+            "start": "14:00",
+            "end": "14:30",
+            "task": "审稿",
+            "minutes": "45"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "未安排"
+            },
+            {
+              "kind": "contains",
+              "value": "45"
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "日程只在浏览器内处理，按需保存本机。"
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "根据访客输入的当天范围、固定时段、可移动任务及其时长生成不重叠的时间轴，插入临时事项后保持固定项并预览保留、移动和未排项及原因，允许确认、放弃和撤销并导出已确认计划。"
     ],
-    "output": {
-      "label": "已确认计划",
-      "description": "按时序列出起止、分类、分钟与未排原因，预览标新旧时段。"
-    },
-    "acceptance": [
-      {
-        "id": "morning",
-        "given": {
-          "start": "09:00",
-          "end": "12:00",
-          "task": "写方案",
-          "minutes": "60"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "写方案"
-          },
-          {
-            "kind": "contains",
-            "value": "10:00"
-          }
-        ]
-      },
-      {
-        "id": "change",
-        "given": {
-          "start": "09:00",
-          "end": "12:00",
-          "task": "复核",
-          "minutes": "60"
-        },
-        "expect": [],
-        "actions": [
-          {
-            "do": "click",
-            "target": "@primary"
-          },
-          {
-            "do": "click",
-            "target": "添加固定时段"
-          },
-          {
-            "do": "type",
-            "target": "#fixed-name",
-            "text": "临时会议"
-          },
-          {
-            "do": "type",
-            "target": "#fixed-start",
-            "text": "09:00"
-          },
-          {
-            "do": "type",
-            "target": "#fixed-end",
-            "text": "09:30"
-          },
-          {
-            "do": "click",
-            "target": "@primary"
-          },
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "10:30"
-          },
-          {
-            "do": "click",
-            "target": "确认调整"
-          },
-          {
-            "do": "click",
-            "target": "撤销上次确认"
-          },
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "10:00"
-          }
-        ]
-      },
-      {
-        "id": "short",
-        "given": {
-          "start": "14:00",
-          "end": "14:30",
-          "task": "审稿",
-          "minutes": "45"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "未安排"
-          },
-          {
-            "kind": "contains",
-            "value": "45"
-          }
-        ]
-      }
-    ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "日程只在浏览器内处理，按需保存本机。"
-  }
-],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["根据访客输入的当天范围、固定时段、可移动任务及其时长生成不重叠的时间轴，插入临时事项后保持固定项并预览保留、移动和未排项及原因，允许确认、放弃和撤销并导出已确认计划。"],"requiresAuth":true,"requiresBilling":false},
+    "requiresAuth": true,
+    "requiresBilling": false
+  },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in"],"reviewPricing":true},
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "9490dca60690335494b509719b482a9aa079a34de38b6ba050fa95a73cd57160",
   "assetPlan": [],
   "recipeCss": ":root{--background:#edfa82;--surface:#ffffff;--surface-alt:#f6fadf;--text:#20251c;--line:#626753;--accent:#ac104d;--on-accent:#ffffff;--radius:16px}body{background:var(--background);color:var(--text);font-family:'Noto Sans SC',sans-serif;line-height:1.8;overflow-wrap:anywhere}.ss-tool{background:white;border-radius:16px;border:none}input,select,textarea,button{font:inherit;color:inherit;background:white;border:1px solid var(--line);border-radius:8px;accent-color:var(--accent);transition:background-color .15s}a,summary{color:inherit;text-decoration:underline}a:hover,summary:hover,input:hover,select:hover,textarea:hover,button:hover{background:#edf3cc}input:active,select:active,textarea:active{background:#dce89d}button:active,a:active,summary:active,.ss-primary:active{background:#60092b;color:white}:focus-visible{outline:3px solid #20251c;outline-offset:3px}.ss-primary{background:#ac104d;color:white;border:none;border-radius:8px}.ss-primary:hover{background:#860939}.ss-primary:hover:active{background:#60092b}button:disabled,input:disabled,select:disabled,textarea:disabled,.ss-primary[aria-disabled=true]{background:#efbbce;color:#61102f}mark{background:#edfa82;color:inherit}[data-tool-output],td{font-variant-numeric:tabular-nums}[data-state=result] [data-tool-output],[data-state=success] [data-tool-output],[data-state=preview] [data-tool-output]{animation:arrive .18s ease-out}@keyframes arrive{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}",
-  "qualityData": {"cloudUploads":false,"retentionDays":0,"donation":false},
+  "qualityData": {
+    "cloudUploads": false,
+    "retentionDays": 0,
+    "donation": false
+  },
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "planner"
+    "executableCapabilityIds": [
+      "planner"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700&display=swap"
   ],
-  "authE2E": false,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700&display=swap"],
   "ogImage": null,
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "排程",
-    "links": [
-      {
-        "label": "计划表",
-        "href": "/"
-      },
-      {
-        "label": "价格与方案",
-        "href": "/pricing/"
-      },
-      {
-        "label": "联系站主",
-        "href": "/contact/"
-      }
-    ]
-  },
-  {
-    "title": "数据与账单",
-    "links": [
-      {
-        "label": "隐私说明",
-        "href": "/privacy/"
-      },
-      {
-        "label": "浏览器存储说明",
-        "href": "/cookies/"
-      },
-      {
-        "label": "订阅与退款",
-        "href": "/terms/"
-      },
-      {
-        "label": "退款说明",
-        "href": "/refund/"
-      }
-    ]
+    {
+      "title": "排程",
+      "links": [
+        {
+          "label": "计划表",
+          "href": "/"
+        },
+        {
+          "label": "价格与方案",
+          "href": "/pricing/"
+        },
+        {
+          "label": "联系站主",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "数据与账单",
+      "links": [
+        {
+          "label": "隐私说明",
+          "href": "/privacy/"
+        },
+        {
+          "label": "浏览器存储说明",
+          "href": "/cookies/"
+        },
+        {
+          "label": "订阅与退款",
+          "href": "/terms/"
+        },
+        {
+          "label": "退款说明",
+          "href": "/refund/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "本站由站主独立运营。",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in"
+    ],
+    "reviewPricing": true
   }
-],
-  "footerNote": "本站由站主独立运营。"
 }

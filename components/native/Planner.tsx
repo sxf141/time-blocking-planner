@@ -31,7 +31,7 @@ function Timeline({s,old,w,toggle}:{s:Schedule;old?:Schedule;w:UiStrings;toggle?
  </div>
 }
 export function Planner({w}:{w:UiStrings}){
- const [desk,set]=useState<Desk>(initial),[backup,save]=useState<Desk>(),[remember,tick]=useState(false),[warning,warn]=useState(false)
+ const [desk,set]=useState<Desk>(()=>({day:{...empty,tasks:[{...empty.tasks[0],name:w.sampleName}]}})),[backup,save]=useState<Desk>(),[remember,tick]=useState(false),[warning,warn]=useState(false)
  const [error,show]=useState(''),[status,say]=useState(''),[busy,wait]=useState(''),[sent,done]=useState(false)
  const [stamp,date]=useState(''),attempt=useRef(false)
  const {current,preview,day,previous}=desk
