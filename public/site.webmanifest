@@ -1,0 +1,16 @@
+{
+  "name": "查下time Blocking Planner这个词能不能做",
+  "short_name": "查下time Blocking Planner这",
+  "description": "安排固定事项与待办。会议改动后，先看哪些任务移动、哪些放不下，再决定是否应用。",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#edfa82",
+  "theme_color": "#edfa82",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

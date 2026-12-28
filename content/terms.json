@@ -1,0 +1,28 @@
+{
+  "title": "订阅与退款说明｜查下time Blocking Planner这个词能不能做",
+  "description": "查看订阅的计费周期、取消续订与退款申请说明。",
+  "h1": "订阅与退款说明",
+  "heroText": "订阅前请核对结账页的扣款金额和续订周期。本站是由站主独立运营的网站。",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "subscription",
+      "title": "续订与取消",
+      "body": "订阅按选定周期续订。若不想进入下一周期，请在扣款前取消续订；如无法找到取消入口，请通过[联系表单](/contact/)提供订单号。"
+    },
+    {
+      "id": "refunds",
+      "title": "退款申请",
+      "body": "取消续订不是退款申请。若已扣款并希望退款，请按[退款说明](/refund/)提交订单信息。"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "订阅与退款说明",
+    "author": {
+      "@type": "Organization",
+      "name": "查下time Blocking Planner这个词能不能做"
+    }
+  }
+}

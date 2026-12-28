@@ -1,0 +1,30 @@
+{
+  "title": "查下time Blocking Planner这个词能不能做｜退款说明",
+  "description": "了解取消续订与退款的区别，以及申请退款时应提供哪些订单信息。",
+  "h1": "退款说明",
+  "heroText": "取消续订和退回已支付的款项是两件事。如果你要核对一笔已发生的扣款，请单独提出退款申请。",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "eligibility",
+      "title": "未交付的权益",
+      "body": "如果已付款但本站无法交付所购买的权益，本站会退款。续订规则和其他适用条款见[订阅与退款](/terms/)。"
+    },
+    {
+      "id": "request",
+      "title": "如何申请退款",
+      "body": "请通过[联系表单](/contact/)提供订单号、扣款日期、金额和退款原因。不要发送密码、完整银行卡号或验证码。"
+    },
+    {
+      "id": "operator",
+      "title": "由谁处理",
+      "body": "本站是由站长独立运营的网站。站长会根据你提供的信息核对订单。"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "url": "https://site.example/refund/",
+    "name": "退款说明"
+  }
+}

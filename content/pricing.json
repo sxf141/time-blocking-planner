@@ -1,0 +1,258 @@
+{
+  "title": "时间分块计划表价格｜查下time Blocking Planner这个词能不能做",
+  "description": "查看时间分块计划表价格。比较免费排程、常用和备份方案，选适合自己的付费周期。",
+  "h1": "时间分块计划表价格",
+  "heroText": "时间分块计划表价格按个人使用需求区分：偶尔排一天可以先免费用；经常复用日程或需要恢复备份，再考虑订阅。",
+  "ctas": [
+    {
+      "label": "免费排今天",
+      "href": "/",
+      "primary": true,
+      "product": "free"
+    },
+    {
+      "label": "订阅常用（月付）",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "personal_monthly"
+    },
+    {
+      "label": "订阅常用（年付）",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "personal_yearly"
+    },
+    {
+      "label": "订阅备份（月付）",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "backup_monthly"
+    },
+    {
+      "label": "订阅备份（年付）",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "backup_yearly"
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "选择方案",
+      "body": "本站是由站主独立运营的网站。",
+      "items": [
+        {
+          "title": "免费",
+          "body": "$0。生成当天时间轴，预览临时变更，导出已确认计划。"
+        },
+        {
+          "title": "常用",
+          "body": "$3 首月（原价 ~~$5~~）；新用户首次订阅首月3美元，每人一次；之后每月5美元。适合复用模板、回看计划。"
+        },
+        {
+          "title": "常用",
+          "body": "约 $4.08/月，按年收取 $49，续订每年 $49。比按常规月价连续付十二个月省约 18%。"
+        },
+        {
+          "title": "备份",
+          "body": "$9/月。适合需要恢复备份的个人计划。"
+        },
+        {
+          "title": "备份",
+          "body": "约 $7.42/月，按年收取 $89，续订每年 $89。比连续按月付十二个月省约 18%。"
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "额度对比",
+      "body": "同一方案不因付款周期不同而改变额度。",
+      "table": {
+        "caption": "个人订阅额度",
+        "columns": [
+          "项目",
+          "常用",
+          "备份"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "每月使用次数",
+              "30",
+              "100"
+            ]
+          },
+          {
+            "cells": [
+              "模板",
+              "5",
+              "20"
+            ]
+          },
+          {
+            "cells": [
+              "历史版本",
+              "30",
+              "120"
+            ]
+          },
+          {
+            "cells": [
+              "每月备份恢复次数",
+              "0",
+              "10"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "faq",
+      "title": "账单问答",
+      "body": "付款后请保留订单号，方便日后查找对应账单。"
+    }
+  ],
+  "faq": [
+    {
+      "question": "如何核对首笔扣款？",
+      "answer": "付款前请核对结账页的应付金额与所选付款周期。"
+    },
+    {
+      "question": "如何取消续订？",
+      "answer": "请在下一次扣款前按[订阅与退款说明](/terms/)办理。"
+    },
+    {
+      "question": "发现重复扣款怎么办？",
+      "answer": "请通过[账单联系表单](/contact/)提供订单号、扣款日期和金额，以便核对；不要发送完整卡号。"
+    },
+    {
+      "question": "怎样申请退款？",
+      "answer": "请按[退款说明](/refund/)提交申请。"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "时间分块计划表",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "价格与方案",
+            "item": "https://site.example/pricing/"
+          }
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "查下time Blocking Planner这个词能不能做",
+        "url": "https://site.example/pricing/",
+        "applicationCategory": "ProductivityApplication",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "免费",
+            "price": 0,
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "常用",
+            "price": 5,
+            "priceCurrency": "USD",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": 5,
+              "priceCurrency": "USD",
+              "billingDuration": "P1M"
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "常用",
+            "price": 49,
+            "priceCurrency": "USD",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": 49,
+              "priceCurrency": "USD",
+              "billingDuration": "P1Y"
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "备份",
+            "price": 9,
+            "priceCurrency": "USD",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": 9,
+              "priceCurrency": "USD",
+              "billingDuration": "P1M"
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "备份",
+            "price": 89,
+            "priceCurrency": "USD",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": 89,
+              "priceCurrency": "USD",
+              "billingDuration": "P1Y"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "如何核对首笔扣款？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "付款前请核对结账页的应付金额与所选付款周期。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "如何取消续订？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "请在下一次扣款前按订阅与退款说明办理。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "发现重复扣款怎么办？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "请通过账单联系表单提供订单号、扣款日期和金额，以便核对；不要发送完整卡号。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "怎样申请退款？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "请按退款说明提交申请。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "title": "查下time Blocking Planner这个词能不能做｜浏览器存储说明",
+  "description": "了解清除本站的浏览器数据前该保留什么，以及如何只清理本站的数据。",
+  "h1": "浏览器存储说明",
+  "heroText": "清理浏览器里的站点数据前，先导出已确认的计划。浏览器里的记录和导出的文件是两回事。",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "before-clearing",
+      "title": "清理前留份记录",
+      "body": "如果会议变更后还没确认新计划，先记下剩余任务的顺序，并标出未安排任务。回到[时间分块计划表](/)时，可以用这份记录核对任务顺序。"
+    },
+    {
+      "id": "manage-storage",
+      "title": "管理站点数据",
+      "body": "在浏览器设置中按站点查看或删除数据。只想清理本站时，不必清除所有网站的数据。"
+    },
+    {
+      "id": "privacy",
+      "title": "数据与隐私",
+      "body": "本站是由站长独立运营的网站。有关个人信息的处理，请参阅[隐私说明](/privacy/)。"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "url": "https://site.example/cookies/",
+    "name": "浏览器存储说明"
+  }
+}

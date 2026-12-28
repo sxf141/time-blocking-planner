@@ -1,0 +1,28 @@
+{
+  "title": "隐私说明｜查下time Blocking Planner这个词能不能做",
+  "description": "了解当天计划在本机的保存方式，以及通过联系表单发送的信息如何使用。",
+  "h1": "隐私说明",
+  "heroText": "当天计划可用本机保存；通过联系表单发出的内容会交给站主处理。",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "local-data",
+      "title": "本机计划",
+      "body": "清除浏览器的站点数据前，先导出需要保留的已确认计划。导出的文件由你自行保管。"
+    },
+    {
+      "id": "messages",
+      "title": "联系记录",
+      "body": "本站是由站主独立运营的网站。表单消息用于处理你的请求；如需查询或删除已提交的信息，请通过[联系表单](/contact/)说明对应的消息主题。"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "隐私说明",
+    "author": {
+      "@type": "Organization",
+      "name": "查下time Blocking Planner这个词能不能做"
+    }
+  }
+}
