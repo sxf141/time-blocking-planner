@@ -196,12 +196,29 @@ async function retainedStyle(request, response, env, ctx) {
   return response;
 }
 
+import {handleShipsiteAuth} from './lib/shipsite-auth.mjs';
+import {handleShipsiteRelay} from './lib/shipsite-relay.mjs';
+import {site} from './backend/site.mjs';
 export default {
   async fetch(request, env, ctx) {
+    const response = await this.respond(request,env,ctx);
+    if(env.SHIPSITE_ENVIRONMENT !== 'preview')return response;
+    const result=new Response(response.body,response);
+    result.headers.set('X-Robots-Tag','noindex, nofollow');
+    return result;
+  },
+  async respond(request, env, ctx) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
+    const relay=await handleShipsiteRelay(request,env);
+    if(relay)return relay;
+    const auth=await handleShipsiteAuth(request,env);
+    if(auth)return auth;
+    const target=new URL(request.url);
+    if(target.pathname.startsWith('/api/'))return site(request,env);
+    if(['GET','HEAD'].includes(request.method)&&/^\/(privacy|terms|contact|refund|cookies|pricing)$/.test(target.pathname)){target.pathname+='/';return Response.redirect(target.href,308)}
     const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);

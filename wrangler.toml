@@ -21,6 +21,7 @@ binding = "CF_VERSION_METADATA"
 [vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-c4cee2b9-931-time-blocking-p.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+SHIPSITE_PROJECT_ID = "prj_c4cee2b9-931"
 
 [env.preview]
 name = "time-blocking-planner-preview"
@@ -41,6 +42,7 @@ binding = "CF_VERSION_METADATA"
 [env.preview.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-c4cee2b9-931-time-blocking-p.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "preview"
+SHIPSITE_PROJECT_ID = "prj_c4cee2b9-931"
 
 [env.production]
 name = "time-blocking-planner"
@@ -61,3 +63,14 @@ binding = "CF_VERSION_METADATA"
 [env.production.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-c4cee2b9-931-time-blocking-p.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+SHIPSITE_PROJECT_ID = "prj_c4cee2b9-931"
+
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "time-blocking-planner-preview"
+database_id = "0e2c2136-647b-437b-8fe4-a4cc61524790"
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "time-blocking-planner-production"
+database_id = "b357f65b-bc2e-4782-8496-81b8434f935b"

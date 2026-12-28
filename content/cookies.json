@@ -1,30 +1,25 @@
 {
-  "title": "查下time Blocking Planner这个词能不能做｜浏览器存储说明",
-  "description": "了解清除本站的浏览器数据前该保留什么，以及如何只清理本站的数据。",
-  "h1": "浏览器存储说明",
-  "heroText": "清理浏览器里的站点数据前，先导出已确认的计划。浏览器里的记录和导出的文件是两回事。",
+  "title": "Cookie 政策 — 查下time Blocking Planner这个词能不能做",
+  "description": "查下time Blocking Planner这个词能不能做 的Cookie 政策：数据实践、承诺与联系方式。",
+  "h1": "Cookie 政策",
+  "heroText": "本页说明 查下time Blocking Planner这个词能不能做 的Cookie 政策。最后更新见页脚版权年份；实践如有变更会先更新本页。",
   "ctas": [],
   "sections": [
     {
-      "id": "before-clearing",
-      "title": "清理前留份记录",
-      "body": "如果会议变更后还没确认新计划，先记下剩余任务的顺序，并标出未安排任务。回到[时间分块计划表](/)时，可以用这份记录核对任务顺序。"
+      "id": "cookies",
+      "title": "Cookie 与追踪",
+      "body": "本站不使用非必要 Cookie，因此无需 Cookie 同意横幅。如未来引入分析或广告 Cookie，将先行更新本政策并按所述机制征求同意。 为了解哪些页面对访客有用，正式站会以汇总方式统计页面浏览和点击次数。统计不使用 Cookie、不使用访客或会话标识、不读取或写入你设备上的任何存储，各次记录互不关联，也无法关联到你本人；浏览器发送“请勿跟踪”或“全球隐私控制”信号时不会被统计。"
     },
     {
-      "id": "manage-storage",
-      "title": "管理站点数据",
-      "body": "在浏览器设置中按站点查看或删除数据。只想清理本站时，不必清除所有网站的数据。"
-    },
-    {
-      "id": "privacy",
-      "title": "数据与隐私",
-      "body": "本站是由站长独立运营的网站。有关个人信息的处理，请参阅[隐私说明](/privacy/)。"
+      "id": "non-affiliation",
+      "title": "非官方声明",
+      "body": "本站是独立的非官方资料站，与其所介绍的产品或商标持有者无从属、赞助或背书关系。所有商标归其各自持有者所有。"
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "url": "https://site.example/cookies/",
-    "name": "浏览器存储说明"
+    "name": "Cookie 政策",
+    "dateModified": "2026-12-28"
   }
 }
