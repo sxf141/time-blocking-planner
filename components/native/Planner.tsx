@@ -76,22 +76,27 @@ export function Planner({w}:{w:UiStrings}){
  useEffect(()=>{function start(){if(!backup)save(desk);update(demo(w))}window.addEventListener('try-day',start);return ()=>window.removeEventListener('try-day',start)},[desk,backup,w])
  const dirty=current&&day!==current.day
  const label=problem?problem[1]==='needName'?w.needName:problem[1]==='needFixed'?w.needFixed:problem[1]==='badLength'?w.missingMinutes:w[problem[1] as keyof UiStrings]:current?w.preview:w.create
+ const addFixed=<button type="button" className="quiet" onClick={()=>{edit({fixed:[...day.fixed,{id:crypto.randomUUID(),name:'',start:'',end:''}]});focus('fixed-name'+suffix(day.fixed.length))}}>{w.addFixed}</button>
  const input=<form className="day-form" onSubmit={e=>{e.preventDefault();run()}} noValidate>
  {backup&&<div className="row"><strong data-shipsite-example-credit="">{w.exampleCredit}</strong><button type="button" onClick={()=>{update(backup);save(undefined)}}>{w.restore}</button></div>}
  <div className="edit-list">
  <Fields columns={2}>{field('start',w.start,day.start,start=>edit({start}),'time')}{field('end',w.end,day.end,end=>edit({end}),'time')}</Fields>
- <div className="row"><b>{w.fixed}</b><button type="button" className="quiet" onClick={()=>{edit({fixed:[...day.fixed,{id:crypto.randomUUID(),name:'',start:'',end:''}]});focus('fixed-name'+suffix(day.fixed.length))}}>{w.addFixed}</button></div>
+ {current?<div className="row"><b>{w.fixed}</b>{addFixed}</div>:day.fixed.length>0&&<b>{w.fixed}</b>}
  {day.fixed.map((f,i)=>{const change=(k:string,v:string)=>edit({fixed:day.fixed.map(x=>x===f?{...x,[k]:v}:x)})
  return <div key={f.id} className="appointment"><Fields columns={3}>{field('fixed-name'+suffix(i),w.fixedName,f.name,s=>change('name',s))}{field('fixed-start'+suffix(i),w.from,f.start,s=>change('start',s),'time')}{field('fixed-end'+suffix(i),w.end,f.end,s=>change('end',s),'time')}</Fields><button type="button" className="quiet" onClick={()=>edit({fixed:day.fixed.filter(x=>x!==f)})}>{w.remove}</button></div>})}
  {day.tasks.map((t,i)=>{const change=(k:string,v:string)=>edit({tasks:day.tasks.map(x=>x===t?{...x,[k]:v}:x)})
  return <div key={t.id}><Fields columns={2}>{field('task'+suffix(i),w.task,t.name,s=>change('name',s),'text',w.placeholder,t.done!=null)}{field('minutes'+suffix(i),w.minutes,t.minutes,s=>change('minutes',s),'number','',t.done!=null)}</Fields>
  <div className="row minor">{t.done!=null?<button type="button" className="quiet" onClick={()=>edit({tasks:day.tasks.map(x=>x===t?{...x,done:undefined}:x)})}>{w.unlock}</button>:day.tasks.length>1&&<><button type="button" className="quiet" disabled={!i} onClick={()=>move(i,-1)}>{w.up}</button><button type="button" className="quiet" disabled={i===day.tasks.length-1} onClick={()=>move(i,1)}>{w.down}</button><button type="button" className="quiet" onClick={()=>edit({tasks:day.tasks.filter(x=>x!==t)})}>{w.remove}</button></>}</div></div>})}
+ </div>
+ {!preview?<PrimaryAction className="w-full" type="submit" aria-disabled={!!problem} data-tool-primary="planner" data-jtbd-action="planner">{label}</PrimaryAction>:<div className="row"><PrimaryAction data-tool-primary="planner" data-jtbd-action="planner" onClick={()=>update({previous:current,current:preview,day})}>{w.confirm}</PrimaryAction><button type="button" className="quiet" onClick={()=>update({current,day:current!.day,previous})}>{w.discard}</button></div>}
+ <details className="ss-tool-more"><summary>{w.more}</summary>
+ <div className="row">{!current&&addFixed}
  <button className="quiet" type="button" onClick={()=>{edit({tasks:[...day.tasks,{id:crypto.randomUUID(),name:'',minutes:'60'}]});focus('task'+suffix(day.tasks.length))}}>{w.addTask}</button>
  </div>
- {!preview?<PrimaryAction type="submit" aria-disabled={!!problem} data-tool-primary="planner" data-jtbd-action="planner">{label}</PrimaryAction>:<div className="row"><PrimaryAction data-tool-primary="planner" data-jtbd-action="planner" onClick={()=>update({previous:current,current:preview,day})}>{w.confirm}</PrimaryAction><button type="button" className="quiet" onClick={()=>update({current,day:current!.day,previous})}>{w.discard}</button></div>}
- <details className="ss-tool-more"><summary>{w.more}</summary><Fields columns={2}>{field('base',w.base,day.base,base=>edit({base}),'time')}{field('gap',w.gap,day.gap,gap=>edit({gap}),'number')}</Fields></details>
+ <Fields columns={2}>{field('base',w.base,day.base,base=>edit({base}),'time')}{field('gap',w.gap,day.gap,gap=>edit({gap}),'number')}</Fields>
  {day!==empty&&<button type="button" className="quiet" onClick={()=>{update(initial);if(!backup)forget()}}>{w.clear}</button>}
  {!backup&&<div className="row" data-shipsite-sample=""><button type="button" className="quiet" data-shipsite-example="" onClick={()=>{window.dispatchEvent(new Event('try-day'));document.getElementById('planner')?.scrollIntoView()}}>{w.sample}</button><small data-shipsite-example-credit="">{w.exampleCredit}</small></div>}
+ </details>
  </form>
  const result=current?<div id="answer" className="answer" data-tool-output="planner" aria-live="polite">
  <div className="row"><h2>{preview?w.draft:w.result}</h2><span>{stamp}</span></div>

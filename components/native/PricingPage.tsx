@@ -10,7 +10,7 @@ export default function PricingPage({config,content}:NativeRouteProps){
  if(s.id==='plans'){
  const items=s.items||[]
  const savings=items[2]?.body.split('。')[1]
- return <Section level={1} title={content.h1} lead={content.heroText} id={s.id} key={s.id}>
+ return <Section className="[&_h1]:text-display [&_h1]:lg:text-5" level={1} title={content.h1} lead={content.heroText} id={s.id} key={s.id}>
  <h2>{s.title}</h2><p>{w.plansPaused}</p>
  <Plans periods={{month:w.perMonth,year:<>{w.perYear}（{savings}）</>,label:`${w.perMonth} / ${w.perYear}`}}>{items.map((item,i)=>{
  if(i && i%2===0)return null
