@@ -1,5 +1,5 @@
 "use client"
-import {useState,useEffect,useRef} from 'react'
+import {useState,useEffect,useLayoutEffect,useRef} from 'react'
 import {ToolFrame,Field,Fields,PrimaryAction} from '@/components/Layout'
 import {empty,plan,issue,span,suffix,type Day,type Schedule} from '@/lib/day'
 import {dateKey,deliver,type Format} from '@/lib/day-export'
@@ -40,12 +40,20 @@ export function Planner({w}:{w:UiStrings}){
  function forget(){tick(false);try{localStorage.removeItem(storage);warn(false)}catch{warn(true)}}
  function update(next:Desk){set(next);show('');say('');done(false)}
  function edit(p:Partial<Day>){update({...desk,day:{...day,...p},preview:undefined})}
- function focus(id:string){requestAnimationFrame(()=>document.getElementById(id)?.focus())}
+ const focusAfterEdit=useRef<string | null>(null)
+ useLayoutEffect(()=>{
+  const id=focusAfterEdit.current
+  focusAfterEdit.current=null
+  if(id)document.getElementById(id)?.focus()
+ })
+ function focus(id:string){
+  focusAfterEdit.current=id
+ }
  const problem=issue(day)
  function run(){
   const tags={tool:'planner',retry:attempt.current};attempt.current=true
   if(!backup)track('task_start',tags)
-  if(problem){show(problem[0]);focus(problem[0]);if(!backup)track('task_error',{...tags,reason:problem[1]});return}
+  if(problem){show(problem[0]);document.getElementById(problem[0])?.focus();if(!backup)track('task_error',{...tags,reason:problem[1]});return}
   const next=plan(day)
   update(current?{...desk,preview:next}:{day,current:next})
   if(!backup)track('task_complete',tags)
@@ -69,7 +77,7 @@ export function Planner({w}:{w:UiStrings}){
  const dirty=current&&day!==current.day
  const label=problem?problem[1]==='needName'?w.needName:problem[1]==='needFixed'?w.needFixed:problem[1]==='badLength'?w.missingMinutes:w[problem[1] as keyof UiStrings]:current?w.preview:w.create
  const input=<form className="day-form" onSubmit={e=>{e.preventDefault();run()}} noValidate>
- {backup&&<div className="row"><strong>{w.exampleLabel}</strong><button type="button" onClick={()=>{update(backup);save(undefined)}}>{w.restore}</button></div>}
+ {backup&&<div className="row"><strong data-shipsite-example-credit="">{w.exampleCredit}</strong><button type="button" onClick={()=>{update(backup);save(undefined)}}>{w.restore}</button></div>}
  <div className="edit-list">
  <Fields columns={2}>{field('start',w.start,day.start,start=>edit({start}),'time')}{field('end',w.end,day.end,end=>edit({end}),'time')}</Fields>
  <div className="row"><b>{w.fixed}</b><button type="button" className="quiet" onClick={()=>{edit({fixed:[...day.fixed,{id:crypto.randomUUID(),name:'',start:'',end:''}]});focus('fixed-name'+suffix(day.fixed.length))}}>{w.addFixed}</button></div>
@@ -83,6 +91,7 @@ export function Planner({w}:{w:UiStrings}){
  {!preview?<PrimaryAction type="submit" aria-disabled={!!problem} data-tool-primary="planner" data-jtbd-action="planner">{label}</PrimaryAction>:<div className="row"><PrimaryAction data-tool-primary="planner" data-jtbd-action="planner" onClick={()=>update({previous:current,current:preview,day})}>{w.confirm}</PrimaryAction><button type="button" className="quiet" onClick={()=>update({current,day:current!.day,previous})}>{w.discard}</button></div>}
  <details className="ss-tool-more"><summary>{w.more}</summary><Fields columns={2}>{field('base',w.base,day.base,base=>edit({base}),'time')}{field('gap',w.gap,day.gap,gap=>edit({gap}),'number')}</Fields></details>
  {day!==empty&&<button type="button" className="quiet" onClick={()=>{update(initial);if(!backup)forget()}}>{w.clear}</button>}
+ {!backup&&<div className="row" data-shipsite-sample=""><button type="button" className="quiet" data-shipsite-example="" onClick={()=>{window.dispatchEvent(new Event('try-day'));document.getElementById('planner')?.scrollIntoView()}}>{w.sample}</button><small data-shipsite-example-credit="">{w.exampleCredit}</small></div>}
  </form>
  const result=current?<div id="answer" className="answer" data-tool-output="planner" aria-live="polite">
  <div className="row"><h2>{preview?w.draft:w.result}</h2><span>{stamp}</span></div>
@@ -100,5 +109,5 @@ export function Planner({w}:{w:UiStrings}){
 }
 export function Example({w}:{w:UiStrings}){
  const sample=demo(w)
- return <div className="example" data-shipsite-sample=""><strong>{w.exampleLabel}</strong><p>{sample.current.day.start}–{sample.current.day.end}</p><p>{sample.current.day.tasks.map(t=>`${t.name} ${t.minutes} ${w.min}`).join('，')}</p><p>{w.reschedule}</p><Timeline s={sample.preview} old={sample.current} w={w}/><button onClick={()=>{window.dispatchEvent(new Event('try-day'));document.getElementById('planner')?.scrollIntoView()}}>{w.sample}</button></div>
+ return <div className="example" data-shipsite-sample=""><strong data-shipsite-example-credit="">{w.exampleCredit}</strong><p>{sample.current.day.start}–{sample.current.day.end}</p><p>{sample.current.day.tasks.map(t=>`${t.name} ${t.minutes} ${w.min}`).join('，')}</p><p>{w.reschedule}</p><Timeline s={sample.preview} old={sample.current} w={w}/></div>
 }

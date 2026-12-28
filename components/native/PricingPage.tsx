@@ -4,7 +4,7 @@ import {Section,Plans,PlanCard,Faq,inline} from '../Layout'
 import {uiStringsFor} from '@/lib/ui-strings'
 export default function PricingPage({config,content}:NativeRouteProps){
  const w=uiStringsFor(config.language)
- return <><SiteHeader config={config}/><main id="main" className="rates">
+ return <><SiteHeader config={config}/><main tabIndex={-1} id="main" className="rates">
  {content.sections.map(s=>{
  const t=s.table
  if(s.id==='plans')return <Section level={1} title={content.h1} lead={content.heroText} id={s.id} key={s.id}>

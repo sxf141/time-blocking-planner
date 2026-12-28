@@ -8,32 +8,32 @@
     {
       "id": "data-categories",
       "title": "我们收集哪些数据",
-      "body": "本站处理以下类别的数据：What a visitor gives the tool (files, text, settings)（来源：the visitor；用途：to do the job the visitor asked for；保留：only for the request; not kept after it unless the visitor saves it；处理方：the visitor's own browser；法律依据：contract）；Account email（来源：the visitor, at sign-in；用途：sign-in, purchases and the receipts and notices that go with them；保留：while the account is open, then deleted on request；处理方：the site's sign-in provider；法律依据：contract）；Payment details（来源：the visitor, at checkout；用途：to take payment；保留：held by the payment provider, never by this site；处理方：the hosted payment provider；法律依据：contract）。超出所述范围的个人数据不会被收集。 为了解哪些页面对访客有用，正式站会以汇总方式统计页面浏览和点击次数。统计不使用 Cookie、不使用访客或会话标识、不读取或写入你设备上的任何存储，各次记录互不关联，也无法关联到你本人；浏览器发送“请勿跟踪”或“全球隐私控制”信号时不会被统计。"
+      "body": "在时间分块计划表里填写的任务名称、时长、会议、完成标记和间隔设置，只在你的浏览器里用于排程。生成时间轴不用提交姓名或邮箱。只有当你主动发送留言时，本站才会保存回复邮箱和留言内容，用于处理你的问题。请不要在留言中附上整份日程。正式站汇总统计页面浏览、点击、排程成功与否及导出格式，用来判断哪些步骤需要改进。统计不使用 Cookie、访客或会话标识，不读写设备存储，也不把多次操作串联成个人记录。浏览器发送“请勿跟踪”或“全球隐私控制”信号时不会被统计。"
     },
     {
       "id": "processors",
-      "title": "数据处理方",
-      "body": "处理这些数据的一方：the visitor's own browser：What a visitor gives the tool (files, text, settings)；the site's sign-in provider：Account email；the hosted payment provider：Payment details。除此之外，数据不会提供给其他任何一方。"
+      "title": "谁处理这些信息",
+      "body": "你的浏览器完成排程、预览和文件生成。站主通过本站服务接收和处理留言。当前不开放登录和购买。将来如开放订阅，登录服务商会为履行服务合同处理账户邮箱，用于登录、购买和相关通知；托管支付服务商会处理付款资料以完成扣款。本站不保存银行卡信息。"
     },
     {
       "id": "retention",
-      "title": "数据保留",
-      "body": "各类数据的保留期限：What a visitor gives the tool (files, text, settings)：only for the request; not kept after it unless the visitor saves it；Account email：while the account is open, then deleted on request；Payment details：held by the payment provider, never by this site。期限届满后数据会被删除。"
+      "title": "保留多久",
+      "body": "默认情况下，刷新页面后计划就会消失。勾选本机保存后，浏览器会记住当天已确认的版本；次日再打开时会清除过期记录。取消勾选或清空计划也可以移除记录。联系留言保存在本站数据库中，可申请删除。今后如开通账户，邮箱在账户存续期间保留，之后可按要求删除；付款资料由支付服务商保管。"
     },
     {
       "id": "rights-contact",
-      "title": "你的权利",
-      "body": "你有权了解、更正或要求删除与你相关的数据。通过本站页面提供的联系渠道提出请求，运营者会在合理时限内回应。"
+      "title": "查阅、更正或删除",
+      "body": "如果需要查询或更正已发送的留言，或要求删除相关数据，请提供原留言使用的邮箱、发送日期和请求事项。站主会在合理期限内回复。"
     },
     {
       "id": "non-affiliation",
-      "title": "非官方声明",
-      "body": "本站是独立的非官方资料站，与其所介绍的产品或商标持有者无从属、赞助或背书关系。所有商标归其各自持有者所有。"
+      "title": "独立运营声明",
+      "body": "本站独立运营，与所提及的产品或商标持有者没有隶属、赞助或背书关系。商标归各自持有者所有。"
     },
     {
       "id": "your-files",
-      "title": "你的文件",
-      "body": "在你设备上运行的处理不会上传任何文件。本站只匿名记录每次处理的概况（如时长、格式、是否成功），不记录文件内容或文件名。"
+      "title": "导出的文件",
+      "body": "复制的文本留在剪贴板，CSV 和 ICS 由浏览器下载，打印时由你选择打印机或保存位置。本站不上传文件，不统计文件名或内容。清除站点数据不会删除已下载的副本，使用共享设备时请另行清理。"
     }
   ],
   "schema": {
