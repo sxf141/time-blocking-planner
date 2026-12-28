@@ -54,3 +54,6 @@ main:has(.desk)>.ss-section.ss-lines>.ss-container{grid-column:feature}
 /* Share the planner edge; the kit still limits the measure of individual paragraphs. */
 #main:has(.desk) > .ss-section:not(.ss-band,.ss-closing) > .ss-container {inline-size:100%;margin-inline:0}
 .ss-header-row>.ss-brand{max-inline-size:70%;white-space:normal}.ss-header-row>.ss-brand>.ss-brand-name{white-space:normal;text-wrap:balance;overflow-wrap:anywhere}.ss-header-menu>summary{min-inline-size:44px;justify-content:center}.policy .ss-primary{justify-self:start;min-inline-size:min(100%,240px);text-decoration:none}.message{background:#f6fadf}.message button{width:100%}main:has(.message) h2{margin-bottom:12px}main:has(.message) p+p{margin-top:8px}
+.ss-action > .ss-primary[aria-disabled="true"]{background:var(--accent);color:var(--on-accent);opacity:1;align-self:flex-start}
+.ss-plans-wrap:has(input[value="month"]:checked) .annual,
+.ss-plans-wrap:has(input[value="year"]:checked) :is(.monthly,li:has(>.monthly)){display:none}
