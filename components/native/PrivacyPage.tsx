@@ -9,11 +9,11 @@ const topics: Record<string, string[]> = {
 }
 export default function PrivacyPage({config,content}:NativeRouteProps){
  const w=uiStringsFor(config.language)
- return <><SiteHeader config={config}/><main tabIndex={-1} id="main" className="policy ss-reading"><Section level={1} title={content.h1} lead={content.heroText}><nav>{content.sections.map(s=><a key={s.id} href={'#'+s.id}>{s.title}</a>)}</nav></Section>
+ return <><SiteHeader config={config}/><main tabIndex={-1} id="main" className="policy ss-reading"><Section level={1} title={content.h1}><p>{inline(content.heroText)}</p><nav>{content.sections.map(s=><a key={s.id} href={'#'+s.id}>{s.title}</a>)}</nav></Section>
  {content.sections.map((s,i)=><Section id={s.id} key={s.id} title={s.title} band={i%2===0}>
  {topics[s.id] ? <div className="ss-scroll">
    <table aria-label={s.title}><tbody>
      {(s.body ?? '').split(/(?<=。)/).map((sentence,index)=><tr key={sentence}><th scope="row">{topics[s.id][index]}</th><td>{inline(sentence)}</td></tr>)}
    </tbody></table>
- </div> : <p>{inline(s.body)}</p>}{s.id==='rights-contact'&&<a href="/contact/">{w.contactOwner}</a>}{s.id==='your-files'&&<a href="/#planner">{w.back}</a>}</Section>)}</main><SiteFooter config={config}/></>
+ </div> : <div className="ss-flow"><p>{inline(s.body)}</p></div>}{s.id==='rights-contact'&&<a href="/contact/">{w.contactOwner}</a>}{s.id==='your-files'&&<a href="/#planner">{w.back}</a>}</Section>)}</main><SiteFooter config={config}/></>
 }

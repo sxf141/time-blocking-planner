@@ -11,13 +11,17 @@ export default function HomePage({config,content}:NativeRouteProps){
    <p>{inline(content.heroText)}</p>
    <Planner w={w}/>
  </HeroTool>
- {content.sections.map((s,i)=>s.id==='closing'?<Closing id={s.id} key={s.id} title={s.title} action={<a className="ss-primary" href="#planner">{w.back}</a>}/>:<Section className="ss-reading" key={s.id} id={s.id} title={s.title} lead={s.body} band={i%2===1} aside={s.id==='worked-example'?<><figure className="ss-figure"><img src="/images/gaps.png" width="600" height="140" alt="一条完整色带与分成一短一长的等量色带"/></figure><Example w={w}/></>:undefined}>
+ {content.sections.map((s,i)=>s.id==='closing'?<Closing id={s.id} key={s.id} title={s.title} action={<a className="ss-primary" href="#planner">{w.back}</a>}/>:<Section className="ss-reading" key={s.id} id={s.id} title={s.title} band={i%2===1}>
+ {s.body && <p>{inline(s.body)}</p>}
  {(s.steps||s.items)&&<table aria-label={s.title}><tbody>
    {(s.steps||s.items||[]).map((t,index)=><tr key={t.title}>
      <th scope="row">{s.steps&&`${index+1}. `}{t.title}</th>
      <td>{inline(t.body)}</td>
    </tr>)}
  </tbody></table>}
+ {s.id==='worked-example' && <>
+   <figure className="ss-figure"><img src="/images/gaps.png" width="600" height="140" alt="一条完整色带与分成一短一长的等量色带"/></figure><Example w={w}/>
+ </>}
  </Section>)}
  </main><SiteFooter config={config}/></>
 }
