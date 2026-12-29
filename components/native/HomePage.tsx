@@ -1,6 +1,6 @@
 import type {NativeRouteProps} from './registry'
 import {SiteHeader,SiteFooter} from '../site/SiteChrome'
-import {HeroTool,Section,Points,Closing,inline} from '../Layout'
+import {HeroTool,Section,Closing,inline} from '../Layout'
 import {uiStringsFor} from '@/lib/ui-strings'
 import {Planner,Example} from './Planner'
 
@@ -11,8 +11,13 @@ export default function HomePage({config,content}:NativeRouteProps){
    <p>{inline(content.heroText)}</p>
    <Planner w={w}/>
  </HeroTool>
- {content.sections.map((s,i)=>s.id==='closing'?<Closing id={s.id} key={s.id} title={s.title} action={<a className="ss-primary" href="#planner">{w.back}</a>}/>:<Section key={s.id} id={s.id} title={s.title} lead={s.body} band={i%2===1} aside={s.id==='worked-example'?<Example w={w}/>:undefined}>
- {(s.steps||s.items)&&<Points items={(s.steps||s.items||[]).map(t=>({title:t.title,text:inline(t.body)}))} ordered={!!s.steps}/>}
+ {content.sections.map((s,i)=>s.id==='closing'?<Closing id={s.id} key={s.id} title={s.title} action={<a className="ss-primary" href="#planner">{w.back}</a>}/>:<Section className="ss-reading" key={s.id} id={s.id} title={s.title} lead={s.body} band={i%2===1} aside={s.id==='worked-example'?<><figure className="ss-figure"><img src="/images/gaps.png" width="600" height="140" alt="一条完整色带与分成一短一长的等量色带"/></figure><Example w={w}/></>:undefined}>
+ {(s.steps||s.items)&&<table aria-label={s.title}><tbody>
+   {(s.steps||s.items||[]).map((t,index)=><tr key={t.title}>
+     <th scope="row">{s.steps&&`${index+1}. `}{t.title}</th>
+     <td>{inline(t.body)}</td>
+   </tr>)}
+ </tbody></table>}
  </Section>)}
  </main><SiteFooter config={config}/></>
 }
