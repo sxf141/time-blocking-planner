@@ -19,5 +19,6 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export default async function HomePage() {
   const content = await loadPageContent(homeRoute.contentKey, homeRoute);
-  return <PageRenderer route={homeRoute} content={content} config={siteConfig} />;
+  const homeConfig = { ...siteConfig, brandName: content.h1 };
+  return <PageRenderer route={homeRoute} content={content} config={homeConfig} />;
 }
