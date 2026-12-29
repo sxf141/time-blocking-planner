@@ -51,13 +51,14 @@ button,summary{cursor:pointer}button{padding:7px 14px;min-height:44px}.quiet{bac
 .message{display:grid;gap:18px;background:var(--accent-soft);padding:clamp(18px,3vw,36px);border-radius:18px}.message :is(input,textarea){width:100%;background:white;color:#132f33;border:2px solid #527477;border-radius:8px;padding:12px}.message :is(input,textarea):hover{border-color:#122829}.message :focus-visible{outline:3px solid var(--accent);outline-offset:3px}.message p:empty{margin:0}.policy p{line-height:1.8}
 .ss-reading :where(.ss-container,.ss-body,.ss-flow,p,article){--ss-measure:var(--ss-lead)}
 p,li,td{text-wrap:pretty}
+.ss-hero-head h1{@apply text-display}
 h1,h2,h3,.ss-lead,.ss-hero-lead{text-wrap:balance}
 .ss-lead,.ss-hero-lead{line-height:1.6}.policy nav{display:flex;flex-wrap:wrap;gap:16px 25px}.policy a,.message a{text-decoration:underline;text-underline-offset:4px}.policy article{display:grid;gap:12px}.policy article+article{margin-top:36px}
 .skip{position:absolute;inset-inline-start:var(--ss-gutter,20px);inset-block-start:12px;z-index:20}.skip:focus{padding:12px;background:white;color:#003d38}
 main:has(.desk)>.ss-section.ss-lines>.ss-container{grid-column:feature}
 /* Share the planner edge; the kit still limits the measure of individual paragraphs. */
 #main:has(.desk) > .ss-section:not(.ss-band,.ss-closing) > .ss-container {inline-size:100%;margin-inline:0}
-.ss-header-row>.ss-brand{max-inline-size:70%;white-space:normal}.ss-header-row>.ss-brand>.ss-brand-name{white-space:normal;text-wrap:balance;overflow-wrap:anywhere}.ss-header-menu>summary{min-inline-size:44px;justify-content:center}.policy .ss-primary{justify-self:start;min-inline-size:min(100%,240px);text-decoration:none}.message{background:#f6fadf}.message button{width:100%}main:has(.message) h2{margin-bottom:12px}main:has(.message) p+p{margin-top:8px}
+.ss-header-row>.ss-brand{max-inline-size:70%;white-space:normal}.ss-header-row>.ss-brand>.ss-brand-name{white-space:normal;text-wrap:balance;overflow-wrap:anywhere}.ss-header-menu>summary{min-inline-size:44px;justify-content:center}.policy .ss-primary{justify-self:start;min-inline-size:min(100%,240px);text-decoration:none}.message{background:#f6fadf}.message button{width:100%}main:has(.message) h2{margin-bottom:12px}main:has(.message) p+p{margin-top:var(--space-s)}
 .ss-action > .ss-primary[aria-disabled="true"]{background:var(--accent);color:var(--on-accent);opacity:1;align-self:flex-start}
 .ss-plans-wrap:has(input[value="month"]:checked) .annual,
 .ss-plans-wrap:has(input[value="year"]:checked) :is(.monthly,li:has(>.monthly)){display:none}
