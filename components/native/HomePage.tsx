@@ -21,6 +21,7 @@ export default function HomePage({config,content}:NativeRouteProps){
  </tbody></table>}
  {s.id==='worked-example' && <>
    <figure className="ss-figure"><img src="/images/gaps.png" width="600" height="140" alt="一条完整色带与分成一短一长的等量色带"/></figure><Example w={w}/>
+   <p><a href="/meeting-travel-time/">外出开会怎么安排往返时间？</a></p>
  </>}
  </Section>)}
  </main><SiteFooter config={config}/></>
