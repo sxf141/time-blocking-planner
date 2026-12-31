@@ -45,6 +45,18 @@
       "lastModified": "2026-12-28"
     },
     {
+      "path": "/meeting-travel-time/",
+      "contentKey": "meeting-travel-time",
+      "title": "外出开会怎么安排往返时间｜时间分块计划表",
+      "description": "从会议开始时间倒推签到和出发时间，再算出几点能回来。用一份90分钟的报告对比只记会议和留足往返时间的两种安排。",
+      "index": true,
+      "canonical": "/meeting-travel-time/",
+      "navLabel": "外出开会",
+      "role": "guide",
+      "indexPolicy": "index",
+      "publicExposure": true
+    },
+    {
       "path": "/privacy/",
       "contentKey": "privacy",
       "title": "隐私说明｜查下time Blocking Planner这个词能不能做",
@@ -735,6 +747,10 @@
         {
           "label": "计划表",
           "href": "/"
+        },
+        {
+          "label": "外出开会的往返时间",
+          "href": "/meeting-travel-time/"
         },
         {
           "label": "价格与方案",
