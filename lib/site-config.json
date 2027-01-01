@@ -87,8 +87,8 @@
     {
       "path": "/pricing/",
       "contentKey": "pricing",
-      "title": "时间分块计划表价格｜查下time Blocking Planner这个词能不能做",
-      "description": "查看时间分块计划表价格。比较免费排程、常用和备份方案，选适合自己的付费周期。",
+      "title": "时间分块计划表价格｜目前仅开放免费排程",
+      "description": "目前仅开放免费计划，不需要账户或付款资料。查看免费排程支持的任务安排、改会预览和导出方式；订阅价格与权益仅供参考。",
       "index": true,
       "canonical": "/pricing/",
       "navLabel": "价格与方案",
