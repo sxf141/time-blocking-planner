@@ -14,16 +14,16 @@ function demo(w:UiStrings){
  const next={...day,fixed:[{...day.fixed[0],start:'13:30',end:'14:50'},day.fixed[1]]}
  return {day:next,current:plan(day),preview:plan(next)}
 }
-function Timeline({s,old,w,toggle}:{s:Schedule;old?:Schedule;w:UiStrings;toggle?:(id:string)=>void}){
+function Timeline({s,old,w,toggle,example=false}:{example?:boolean;s:Schedule;old?:Schedule;w:UiStrings;toggle?:(id:string)=>void}){
  const items=[...s.blocks,...s.missed]
  return <div className="timeline">
- <div className="row"><strong>{w.planned} {s.used} {w.min}</strong><span>{w.free} {s.free} {w.min}</span></div>
+ <div className="row"><strong>{w.planned} {s.used} {w.min}</strong>{!example&&<span>{w.free} {s.free} {w.min}</span>}</div>
  <div className="strip" aria-hidden="true">{s.blocks.map(b=><i key={b.id} className={b.fixed?'fixed':''} style={{left:`${100*(b.start-s.start)/(s.end-s.start)}%`,width:`${100*(b.end-b.start)/(s.end-s.start)}%`}}/>)}</div>
  {s.blocks.map(b=>{const prev=old?.blocks.find(v=>v.id===b.id); const change=prev&&span(prev)!==span(b)
  return <div key={b.id} className={'slot '+(b.fixed?'fixed':'')}>
  <div className="row"><strong>{span(b)}</strong><b>{b.name}</b></div>
- <div className="row"><span>{b.fixed?w.fixed:b.done?w.done:w.task}　{b.end-b.start} {w.min}</span>
- {toggle&&!b.fixed&&<button type="button" className="quiet" onClick={()=>toggle(b.id)}>{b.done?w.unlock:w.finish}</button>}</div>
+ {(!example||b.fixed)&&<div className="row"><span>{b.fixed?w.fixed:b.done?w.done:w.task}　{b.end-b.start} {w.min}</span>
+ {toggle&&!b.fixed&&<button type="button" className="quiet" onClick={()=>toggle(b.id)}>{b.done?w.unlock:w.finish}</button>}</div>}
  {old&&<div>{prev?change?<><mark>{w.moved}</mark>　{w.before} {span(prev)}</>:w.keep:b.fixed?w.newFixed:w.added}</div>}
  </div>})}
  {s.missed.map(t=>{const prev=old?.blocks.find(b=>b.id===t.id);return <div key={t.id} className="slot miss"><b>{w.short}：{t.name}（{t.minutes} {w.min}）</b>{prev&&<div>{w.before} {span(prev)}</div>}<p>{w.largest} {t.largest} {w.min}。{w.why}</p></div>})}
@@ -114,5 +114,5 @@ export function Planner({w}:{w:UiStrings}){
 }
 export function Example({w}:{w:UiStrings}){
  const sample=demo(w)
- return <div className="example" data-shipsite-sample=""><strong data-shipsite-example-credit="">{w.exampleCredit}</strong><p>{sample.current.day.start}–{sample.current.day.end}</p><p>{sample.current.day.tasks.map(t=>`${t.name} ${t.minutes} ${w.min}`).join('，')}</p><p>{w.reschedule}</p><Timeline s={sample.preview} old={sample.current} w={w}/></div>
+ return <div className="example" data-shipsite-sample=""><strong data-shipsite-example-credit="">{w.exampleCredit}</strong><p>{sample.current.day.start}–{sample.current.day.end}</p><p>{w.reschedule}</p><Timeline example s={sample.preview} old={sample.current} w={w}/></div>
 }
