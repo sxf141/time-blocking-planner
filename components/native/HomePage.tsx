@@ -8,7 +8,7 @@ export default function HomePage({config,content}:NativeRouteProps){
  const w=uiStringsFor(config.language)
  return <><SiteHeader config={config}/><main tabIndex={-1} id="main">
  <HeroTool title={content.h1}>
-   <p>{inline(content.heroText)}</p>
+   <p className="ss-head">{inline(content.heroText)}</p>
    <Planner w={w}/>
  </HeroTool>
  {content.sections.map((s,i)=>s.id==='closing'?<Closing id={s.id} key={s.id} title={s.title} action={<a className="ss-primary" href="#planner">{w.back}</a>}/>:<Section className="ss-reading" key={s.id} id={s.id} title={s.title} band={i%2===1}>
