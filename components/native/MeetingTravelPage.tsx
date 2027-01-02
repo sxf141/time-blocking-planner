@@ -29,7 +29,10 @@ export default function MeetingTravelPage({ config, content }: NativeRouteProps)
       <Section id={report.id} title={report.title}>
         <p>{inline(report.body)}</p>
         <p><strong>只记会议：</strong>报告可排在 {span(meetingOnly.blocks.find(b => b.id === 'report')!)}。但按这个安排，开始写报告时你还在回程路上。</p>
-        <p><strong>算上往返：</strong>出发前有 20 分钟，回来后有 80 分钟。合计空闲 {trip.free} 分钟，最长连续空档却只有 {trip.missed[0].largest} 分钟，报告需要另找时间。</p>
+        <p><strong>算上往返：</strong>出发前有 20 分钟，15:40 回来到 17:00 只剩 80 分钟。合计空闲 {trip.free} 分钟，最长连续空档却只有 {trip.missed[0].largest} 分钟，排不下连续 90 分钟的报告。</p>
+        <p>任务间隔为 0 分钟时，从 17:00 往前倒推 90 分钟，最晚得在 15:30 回来，才能一口气写完报告。</p>
+        <p>如果只能在 15:40 回来，而报告可以拆开写，就在 13:00 至 13:20 列提纲，15:40 至 16:50 写正文。两段分别是 20 分钟和 70 分钟，正好 90 分钟。如果报告不能拆开，就得另找一段连续 90 分钟的空档。</p>
+        <p>可以按下面的步骤回首页试排，先看整项报告为什么排不下；如果能拆，再把「列提纲」和「写正文」手动填成两项任务。</p>
       </Section>
       <Section id={steps.id} title={steps.title} band>
         <ol>
